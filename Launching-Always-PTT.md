@@ -13,3 +13,11 @@
 [![](https://i.postimg.cc/mD9qWGq1/APTT-4.png)](https://postimg.cc/qhkQ2Wpp)
 
 ***
+
+# GENERAL TROUBLESHOOTING:
+
+## If you get this following error this means that there is a file missing that Always PTT needs to function (ptt.dll). 
+
+[![](https://i.postimg.cc/T1ycDHhx/1.png)](https://postimg.cc/4HgtCPz2)
+
+***
