@@ -1,0 +1,15 @@
+# LAUNCHING ALWAYS PUSH-TO-TALK:
+
+## 1. Launching Always Push-to-Talk.
+
+### 1.1. Run Always PTT from the shortcut in the Start Menu.
+
+[![](https://i.postimg.cc/7LgFHSsX/1.png)](https://postimg.cc/mcgXV1GF)
+
+***
+
+### 1.2. You will now see a new icon appear in your task tray, a white headset icon. You may need to expand the task tray by clicking the small arrow to see the Always PTT icon. You can also drag the icon to the main task tray if you want. The image below shows the two possible locations where the Always PTT icon may appear when running.
+
+[![](https://i.postimg.cc/mD9qWGq1/APTT-4.png)](https://postimg.cc/qhkQ2Wpp)
+
+***
