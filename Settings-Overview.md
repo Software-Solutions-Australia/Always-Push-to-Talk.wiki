@@ -53,3 +53,11 @@
 [![](https://i.postimg.cc/mrkVpd81/9.png)](https://postimg.cc/GB0kHj0b)
 ***
 
+## 4. Run Always PTT Automatically on Windows Startup. 
+
+### 4.1. To run Always PTT automatically on Windows startup, right click on the Always PTT tray icon and go to the "Always PTT Settings" submenu and select the "Run on Windows Startup" option.
+
+[![](https://i.postimg.cc/XYjpbtMq/10.png)](https://postimg.cc/BXzq5Ynf)
+
+***
+
