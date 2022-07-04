@@ -51,13 +51,30 @@
 ### 3.4. To change the size of the OSD, go to the "OSD Size" submenu. Here you can choose the size of the green headset icon that appears when the microphone is active.
 
 [![](https://i.postimg.cc/mrkVpd81/9.png)](https://postimg.cc/GB0kHj0b)
+
 ***
 
-## 4. Run Always PTT Automatically on Windows Startup. 
+## 4. Enable Beep when microphone is activated and deactivated.
 
-### 4.1. To run Always PTT automatically on Windows startup, right click on the Always PTT tray icon and go to the "Always PTT Settings" submenu and select the "Run on Windows Startup" option.
+### 4.1. To enable a beep that sounds when the microphone is activated and deactivated, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Enable Beep" option.
+
+[![](https://i.postimg.cc/GtYPDVzG/12.png)](https://postimg.cc/H8Y7DSqk)
+
+***
+
+## 5. Run Always PTT Automatically on Windows Startup. 
+
+### 5.1. To run Always PTT automatically on Windows startup, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Run on Windows Startup" option.
 
 [![](https://i.postimg.cc/XYjpbtMq/10.png)](https://postimg.cc/BXzq5Ynf)
+
+***
+
+## 6. Automatically Run Always PTT as Administrator.
+
+### 6.1. To automatically run Always PTT as administrator on launch, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Automatically Run as Admin" option. This is to be used when voice audio programs such as Discord are running as admin, Always PTT will lose access to the assigned push-to-talk key if you are running a voice audio a program such as Discord, the only way around that is to run Always PTT as admin too. This settings is made optional because it doesn't make sense to run Always PTT as admin all the time unless you do intend to frequently use Always PTT with programs as mentioned above.
+
+[![](https://i.postimg.cc/7L7vQYB2/11.png)](https://postimg.cc/Jy1dsmCr)
 
 ***
 
