@@ -13,3 +13,17 @@
 [![](https://i.postimg.cc/6QRvxj91/APTT-5.png)](https://postimg.cc/VSf6jF0j)
 
 ***
+
+## 2. Show Volume Mixer.
+
+### 2.1. Right-click the Always PTT tray icon, go to the "Show Windows Settings" submenu and click on "Show Volume Mixer".  
+
+[![](https://i.postimg.cc/gkVwX5fy/15.png)](https://postimg.cc/7fLPjBPb)
+
+***
+
+### 2.2. The Windows "Volume Mixer" options will appear.
+
+[![](https://i.postimg.cc/KYH16pqd/16.png)](https://postimg.cc/Z96Y3Hhc)
+
+***
