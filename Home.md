@@ -17,6 +17,7 @@
 * [Settings Overview](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview)
   - [Assign a Push-to-Talk Key](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#1-assign-a-push-to-talk-key)
   - [Disabling Push-to-Talk](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#2-disabling-push-to-talk)
+  - [On-Screen-Display (OSD) Settings](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#3-on-screen-display-osd-settings)
 
 ***
 
