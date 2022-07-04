@@ -72,9 +72,18 @@
 
 ## 6. Automatically Run Always PTT as Administrator.
 
-### 6.1. To automatically run Always PTT as administrator on launch, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Automatically Run as Admin" option. This is to be used when voice audio programs such as Discord are running as admin, Always PTT will lose access to the assigned push-to-talk key if you are running a voice audio a program such as Discord, the only way around that is to run Always PTT as admin too. This settings is made optional because it doesn't make sense to run Always PTT as admin all the time unless you do intend to frequently use Always PTT with programs as mentioned above.
+### 6.1. To automatically run Always PTT as administrator on launch, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Automatically Run as Admin" option. This is to be used when voice audio programs such as Discord are running as admin. Always PTT will lose access to the assigned push-to-talk key if you are running a voice audio a program such as Discord as admin, the only way around that is to run Always PTT as admin too. This settings is made optional because it doesn't make sense to run Always PTT as admin all the time unless you do intend to frequently use Always PTT with voice audio programs that run as admin.
 
 [![](https://i.postimg.cc/7L7vQYB2/11.png)](https://postimg.cc/Jy1dsmCr)
 
 ***
 
+# SETTINGS TROUBLESHOOTING: 
+
+### If you have problems with settings you've changed or just need to reset them to their defaults you can reset all settings. Right click on the Always PTT tray icon and go to the "Always PTT Settings" submenu. 
+
+### Next, go to the "Help" submenu and select the "Reset Settings to Default" option. This will reset all Always PTT settings to default and restart the program. The only setting not effected by this reset is the "Run on Windows Startup" setting.
+
+[![](https://i.postimg.cc/FRv9JzmZ/11.png)](https://postimg.cc/JyTwf1sD)
+
+***
