@@ -28,7 +28,7 @@
 
 ### 1.5. After clicking the "Install" button the installer will take a moment to install Always PTT. You can view the install log on this screen. If the install was successful, you can now click the "Close" button at the bottom.
 
-[![](https://i.postimg.cc/mZ0NZ77v/5.png)](https://postimg.cc/5jSFnY7g)
+[![](https://i.postimg.cc/T1BHxw6n/5.png)](https://postimg.cc/JHcQcRth)
 
 ***
 
@@ -38,7 +38,7 @@
 
 ### Another possibility is that you did not run the installer while using an account with administrator privileges, you will need to run the installer with an account with administrator privileges.
 
-[![](https://i.postimg.cc/JnS6Wv1g/6.png)](https://postimg.cc/VrBBq70B)
+[![](https://i.postimg.cc/CKJP1J0h/6.png)](https://postimg.cc/Ny97C6LS)
 
 ### If you have clicked the "Abort" or "Ignore" buttons then you will need to reinstall Always PTT as some important files would have already been removed by the installer.
 
