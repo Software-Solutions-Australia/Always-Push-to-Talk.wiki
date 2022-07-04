@@ -8,7 +8,7 @@
 
 ***
 
-### 1.2. You will now see a new icon appear in your task tray, a white headset icon. You may need to expand the task tray by clicking the small arrow to see the Always PTT icon. You can also drag the icon to the main task tray if you want. The image below shows the two possible locations where the Always PTT icon may appear when running.
+### 1.2. You will now see a new icon appear in your task tray, a white headset icon. You may need to expand the task tray by clicking the small arrow to see the Always PTT icon. You can also drag the icon to the main task tray if you want. The image below shows the two possible locations where the Always PTT icon may appear when running. This icon will turn green when your microphone is active (while holding down the assigned push-to-talk key).
 
 [![](https://i.postimg.cc/mD9qWGq1/APTT-4.png)](https://postimg.cc/qhkQ2Wpp)
 
