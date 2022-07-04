@@ -27,3 +27,29 @@
 [![](https://i.postimg.cc/1z8zTJyg/4.png)](https://postimg.cc/4KTZHv7Z)
 
 ***
+
+## 3. On-Screen-Display (OSD) Settings
+
+### 3.1. To change the OSD settings right click on the tray icon and go to the "Always PTT Settings" submenu. Settings changed within this submenu will be remembered next time you launch Always PTT.
+
+[![](https://i.postimg.cc/Cx6z7dWs/5.png)](https://postimg.cc/hXTDP44X)
+
+***
+
+### 3.2. Next, go to the "OSD Settings" submenu, here you can enable the OSD which will display a green headset icon when the microphone is active over the top of any window including full-screen games.
+
+[![](https://i.postimg.cc/mrv3dm0j/6.png)](https://postimg.cc/ns1QrGV9)
+
+***
+
+### 3.3. To change the position of the OSD, go to the "OSD Position" submenu. Here you can choose the position of the green headset icon that appears when the microphone is active.
+
+[![](https://i.postimg.cc/PxFC3Jpj/8.png)](https://postimg.cc/dkrQDqjH)
+
+***
+
+### 3.4. To change the size of the OSD, go to the "OSD Size" submenu. Here you can choose the size of the green headset icon that appears when the microphone is active.
+
+[![](https://i.postimg.cc/mrkVpd81/9.png)](https://postimg.cc/GB0kHj0b)
+***
+
