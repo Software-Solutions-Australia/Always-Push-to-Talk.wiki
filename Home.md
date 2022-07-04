@@ -15,6 +15,7 @@
 * [Launching Always PTT](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Launching-Always-PTT)
 
 * [Settings Overview](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview)
+  - [Assign a Push-to-Talk Key](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#1-assign-a-push-to-talk-key)
 
 ***
 
