@@ -25,7 +25,7 @@
 
 * [Show Windows Settings](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Show-Windows-Settings)
   - [Show Recording Devices](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Show-Windows-Settings#1-show-recording-devices)
-  - 
+  - [Show Volume Mixer](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Show-Windows-Settings#2-show-volume-mixer)
 
 ***
 
