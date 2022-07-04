@@ -84,6 +84,6 @@
 
 ### Next, go to the "Help" submenu and select the "Reset Settings to Default" option. This will reset all Always PTT settings to default and restart the program. The only setting not effected by this reset is the "Run on Windows Startup" setting.
 
-[![](https://i.postimg.cc/FRv9JzmZ/11.png)](https://postimg.cc/JyTwf1sD)
+[![](https://i.postimg.cc/BZmfwv5j/13.png)](https://postimg.cc/hhQYXc5n)
 
 ***
