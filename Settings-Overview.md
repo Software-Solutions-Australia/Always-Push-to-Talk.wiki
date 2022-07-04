@@ -28,7 +28,7 @@
 
 ***
 
-## 3. On-Screen-Display (OSD) Settings (optional).
+## 3. On-Screen-Display (OSD) Settings.
 
 ### 3.1. To change the OSD settings right click on the tray icon and go to the "Always PTT Settings" submenu. Settings changed within this submenu will be remembered next time you launch Always PTT.
 
@@ -54,7 +54,7 @@
 
 ***
 
-## 4. Enable Beep when microphone is activated and deactivated (optional).
+## 4. Enable Beep when microphone is activated and deactivated.
 
 ### 4.1. To enable a beep that sounds when the microphone is activated and deactivated, right click on the Always PTT tray icon, go to the "Always PTT Settings" submenu and select the "Enable Beep" option.
 
