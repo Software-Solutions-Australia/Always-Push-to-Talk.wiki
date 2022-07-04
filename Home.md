@@ -9,6 +9,7 @@
 ***
 
 ## INDEX:
+* [Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Detailed-Install-Instructions)
 
 ***
 
