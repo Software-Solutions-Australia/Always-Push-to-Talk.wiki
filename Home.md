@@ -24,6 +24,8 @@
   - [Settings Troubleshooting](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#settings-troubleshooting)
 
 * [Show Windows Settings](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Show-Windows-Settings)
+  - [Show Recording Devices](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Show-Windows-Settings#1-show-recording-devices)
+  - 
 
 ***
 
