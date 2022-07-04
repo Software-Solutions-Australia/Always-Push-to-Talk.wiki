@@ -2,9 +2,9 @@
 
 [![](https://i.postimg.cc/4yFyjMSM/APTT-1.png)](https://postimg.cc/xNM9zsYy)
 
-### Always PTT will keep your default capture device (your mic) muted unless an assigned push-to-talk key is being pressed.
+### This wiki is currently a work in progress and will eventually cover all aspects of how to use Always PTT.
 
-### Always PTT is designed for Windows 10 and has not been tested on any other versions of Windows.
+### This page is an index where you can jump to the part of the instructions you want to look at.
 
 ***
 
