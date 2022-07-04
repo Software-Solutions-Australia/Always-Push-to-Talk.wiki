@@ -12,7 +12,7 @@
 * [Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Detailed-Install-Instructions)
   - [Installer Troubleshooting](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Detailed-Install-Instructions#installer-troubleshooting)
 
-* [Launching Always PTT](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Launching-Always-Push-to-Talk)
+* [Launching Always PTT](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Launching-Always-PTT)
 
 * [Settings Overview](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview)
 
