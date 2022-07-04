@@ -14,6 +14,8 @@
 
 * [Launching Always PTT](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Launching-Always-PTT)
 
+* [Setting a Default Microphone](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Setting-a-Default-Microphone)
+
 * [Settings Overview](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview)
   - [Assign a Push-to-Talk Key](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#1-assign-a-push-to-talk-key)
   - [Disabling Push-to-Talk](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#2-disabling-push-to-talk)
