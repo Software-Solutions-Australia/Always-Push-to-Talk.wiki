@@ -10,4 +10,6 @@
 
 ### 1.2. The Windows "Sound" options will appear with the "Recording" tab selected.
 
+[![](https://i.postimg.cc/6QRvxj91/APTT-5.png)](https://postimg.cc/VSf6jF0j)
+
 ***
