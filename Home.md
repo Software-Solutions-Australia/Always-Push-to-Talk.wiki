@@ -1,4 +1,4 @@
-# Welcome to the Always-Push-to-Talk wiki!
+# Welcome to the [Always-Push-to-Talk](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk) wiki!
 
 [![](https://i.postimg.cc/4yFyjMSM/APTT-1.png)](https://postimg.cc/xNM9zsYy)
 
