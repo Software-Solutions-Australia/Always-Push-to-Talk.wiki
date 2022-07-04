@@ -26,7 +26,7 @@
 
 ***
 
-### 1.5. After clicking the "Install" button the installer will take a moment to install Hypetrigger Companion. You can view the install log on this screen. If the install was successful, you can now click the "Close" button at the bottom.
+### 1.5. After clicking the "Install" button the installer will take a moment to install Always PTT. You can view the install log on this screen. If the install was successful, you can now click the "Close" button at the bottom.
 
 [![](https://i.postimg.cc/mZ0NZ77v/5.png)](https://postimg.cc/5jSFnY7g)
 
@@ -34,12 +34,12 @@
 
 # INSTALLER TROUBLESHOOTING:
 
-### If you get an error after clicking the "Install" button the cause could be that Hypetrigger Companion is currently running, you will need to close Hypetrigger Companion and then click the "Retry" button to continue. 
+### If you get an error after clicking the "Install" button the cause could be that Always PTT is currently running, you will need to close Always PTT and then click the "Retry" button to continue. 
 
 ### Another possibility is that you did not run the installer while using an account with administrator privileges, you will need to run the installer with an account with administrator privileges.
 
 [![](https://i.postimg.cc/JnS6Wv1g/6.png)](https://postimg.cc/VrBBq70B)
 
-### If you have clicked the "Abort" or "Ignore" buttons then you will need to reinstall Hypetrigger Companion as some important files would have already been removed by the installer.
+### If you have clicked the "Abort" or "Ignore" buttons then you will need to reinstall Always PTT as some important files would have already been removed by the installer.
 
 ***
