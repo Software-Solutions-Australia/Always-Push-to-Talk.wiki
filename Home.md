@@ -2,8 +2,6 @@
 
 [![](https://i.postimg.cc/4yFyjMSM/APTT-1.png)](https://postimg.cc/xNM9zsYy)
 
-### This wiki is currently a work in progress and will eventually cover all aspects of how to use Always PTT.
-
 ### This page is an index where you can jump to the part of the instructions you want to look at.
 
 ***
