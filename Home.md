@@ -21,6 +21,7 @@
   - [Enable Beep when Microphone is Activated & Deactivated (optional)](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#4-enable-beep-when-microphone-is-activated-and-deactivated)
   - [Run Always PTT Automatically on Windows Startup (optional)](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#5-run-always-ptt-automatically-on-windows-startup)
   - [Automatically Run Always PTT as Administrator (optional)](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#6-automatically-run-always-ptt-as-administrator)
+  - [Settings Troubleshooting](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#settings-troubleshooting)
 
 ***
 
