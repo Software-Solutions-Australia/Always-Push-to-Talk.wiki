@@ -19,6 +19,7 @@
   - [Disabling Push-to-Talk](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#2-disabling-push-to-talk)
   - [On-Screen-Display (OSD) Settings](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#3-on-screen-display-osd-settings)
   - [Enable Beep when Microphone is Activated & Deactivated](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#4-enable-beep-when-microphone-is-activated-and-deactivated)
+  - [Run Always PTT Automatically on Windows Startup](https://github.com/Software-Solutions-Australia/Always-Push-to-Talk/wiki/Settings-Overview#5-run-always-ptt-automatically-on-windows-startup)
 
 ***
 
